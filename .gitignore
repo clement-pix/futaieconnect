@@ -1,0 +1,9 @@
+/target/
+*.class
+*.jar
+*.log
+*.dump
+.env
+.env.*
+/.idea/
+/mariadb-data/
